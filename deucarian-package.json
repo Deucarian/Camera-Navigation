@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.camera-navigation",
-  "displayName": "Deucarian Camera Navigation",
+  "displayName": "KernKit Camera Navigation",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "camera-navigation"
