@@ -1,4 +1,4 @@
-# Deucarian Camera Navigation
+# KernKit Camera Navigation
 
 ## Asset selection and project defaults
 
@@ -16,7 +16,7 @@ work in code and Inspector dropdowns.
 
 ## What this is
 
-Deucarian Camera Navigation provides reusable Unity camera pose, framing, transition, orbit, fly, top-down, and waypoint movement primitives. It is input-agnostic by default: projects feed normalized input structs into the controllers or provide their own input adapters.
+KernKit Camera Navigation provides reusable Unity camera pose, framing, transition, orbit, fly, top-down, and waypoint movement primitives. It is input-agnostic by default: projects feed normalized input structs into the controllers or provide their own input adapters.
 
 Package ID: `com.deucarian.camera-navigation`
 
@@ -32,7 +32,7 @@ Current package version: `0.4.0`.
 
 - You need a full app command system, report viewer, media viewer, or toolbar UI.
 - You need a generic input package; this package intentionally stays input-agnostic.
-- You need editor chrome or diagnostics views; those belong to other Deucarian packages.
+- You need editor chrome or diagnostics views; those belong to other KernKits.
 
 ## Install
 
@@ -60,7 +60,7 @@ Requires Unity `2022.3` or newer.
 
 1. Add `DeucarianCameraNavigator` to a GameObject in the scene.
 2. Assign the target `Camera`, or leave it empty to use `Camera.main`.
-3. Open **Deucarian Control Center > Experience > Camera Navigation** to create
+3. Open **KernKits Control Center > Experience > Camera Navigation** to create
    or edit the project Orbit/Fly and automatic-framing assets.
 4. Capture an origin pose and move to a top-down or framed pose from your own gameplay/viewer code:
 
@@ -198,7 +198,7 @@ Does not own:
 - If Orbit stops sooner than expected, compare the configured absolute,
   near-clip, and reference-scale minimums with `GetMinimumDistance`.
 - If Orbit or Fly feels too fast or slow, open the Camera Navigation window and
-  adjust the complete speed profile or restore the approved Deucarian defaults.
+  adjust the complete speed profile or restore the package defaults.
 
 ## Validation
 
