@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.camera-navigation",
   "version": "0.4.0",
-  "displayName": "Deucarian Camera Navigation",
+  "displayName": "KernKit Camera Navigation",
   "description": "Reusable camera pose, framing, transition, orbit, fly, top-down, and waypoint navigation primitives.",
   "unity": "2022.3",
   "author": {
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/Deucarian/Camera-Navigation.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "camera",
     "navigation",
     "orbit",
